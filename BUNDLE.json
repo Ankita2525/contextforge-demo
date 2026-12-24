@@ -1,0 +1,86 @@
+{
+ "built_at": "2026-12-24T03:32:33Z",
+ "bundle_schema": "contextforge.publication.bundle/1",
+ "counts": {
+  "documents": 160,
+  "postings": 66302,
+  "sections": 1198,
+  "terms": 4893
+ },
+ "export_files": {
+  "NOTICES.txt": {
+   "bytes": 14626,
+   "sha256": "b2104b117fe53f43fab7fe981d87e450d2306752a45f40b39059122e935591e5"
+  },
+  "inventory.json": {
+   "bytes": 80138,
+   "sha256": "727b0190295bc627d7e60d4c956a00f400790c763a06e60e17d0468f698a12f8"
+  },
+  "records.json": {
+   "bytes": 1766039,
+   "sha256": "b6a47b7003c2861e718a425a634cdffbccad9f8fc2a38ef5eb3f131e3362988f"
+  }
+ },
+ "file_count": 11,
+ "files": [
+  {
+   "bytes": 22002,
+   "path": "assets/index-B5XGFUkr.css",
+   "sha256": "5a3d9f05893c7e1ea788baef443d8b67126975ea690c824092cc8160ee793da1"
+  },
+  {
+   "bytes": 272184,
+   "path": "assets/index-SF4II4z4.js",
+   "sha256": "d38f868901caa8430c58c45b8965d886483584e5513f923723893228cbc3ba20"
+  },
+  {
+   "bytes": 15160,
+   "path": "assets/worker-7MotnDwB.js",
+   "sha256": "a99e3559770a45dad53c1640d7fc6db2b89f95f66b66815b57ac298ca5d4acfa"
+  },
+  {
+   "bytes": 14626,
+   "path": "data/NOTICES.b2104b117f.txt",
+   "sha256": "b2104b117fe53f43fab7fe981d87e450d2306752a45f40b39059122e935591e5"
+  },
+  {
+   "bytes": 1467184,
+   "path": "data/docs.5ad7f9d1a6.json",
+   "sha256": "5ad7f9d1a6b1c9525277c5b2e9d115055da712ba24f88db7884c63a12363178f"
+  },
+  {
+   "bytes": 3254,
+   "path": "data/evidence.0db99700ca.json",
+   "sha256": "0db99700ca48df12d1d32a5137603aeb1c5e975ed104d668b948f04a8680c4bb"
+  },
+  {
+   "bytes": 603428,
+   "path": "data/index.a9b18ac978.json",
+   "sha256": "a9b18ac97884930a2fbcef6ee9ae9b1e5b737bdb3871233aa2f2bd7bf588787e"
+  },
+  {
+   "bytes": 2785,
+   "path": "data/manifest.json",
+   "sha256": "ea830fd13bb2069d2eacbb97cf9bde153d64ca03581fc492d132155621738714"
+  },
+  {
+   "bytes": 276,
+   "path": "icon.svg",
+   "sha256": "e91805695cc0c1c3aebf7575d9cfc3a7c8be8bed08e01b29aff86964eff96151"
+  },
+  {
+   "bytes": 1212,
+   "path": "index.html",
+   "sha256": "8dc88993188fa2f252bc6c21fab6e2f826e2db6a507e57886f16ba74baf34920"
+  },
+  {
+   "bytes": 320,
+   "path": "theme-init.js",
+   "sha256": "4bbd120d14fa0f08207892fcc15d7704f23dd95aa8a93af6c8c42f4d6b81e738"
+  }
+ ],
+ "fingerprint_sha256": "f0a207f6d27a0fb139e948d89756e6ccba88b58937e9044af00e57f970d0ed90",
+ "hygiene_problems": [],
+ "snapshot_version": "snapshot-v1-f0a207f6d27a",
+ "total_bytes": 2402431
+}
